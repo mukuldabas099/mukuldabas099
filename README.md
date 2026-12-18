@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
 
 <h1>Hi, I'm Mukul Dabas 👋</h1>
 
@@ -73,4 +73,4 @@ Extended CoMesh with five resource-aware protocols, including energy-aware leade
 
 </div>
 
-
+ -->
